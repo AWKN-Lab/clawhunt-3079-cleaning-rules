@@ -1,0 +1,57 @@
+PY=python3.12 (Python 3.12.3)
+未找到能 import pytest 与 yaml 的解释器，尝试建本地 venv 并安装依赖...
+Collecting PyYAML==6.0.2 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.1 kB)
+Collecting pytest==9.2.0 (from -r requirements.txt (line 2))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (767 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: PyYAML, pygments, pluggy, packaging, iniconfig, pytest
+Successfully installed PyYAML-6.0.2 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+TEST_PY=.venv/bin/python (pytest 9.2.0 yaml 6.0.2)
+=== 1/3 自测 pytest ===
+........................................................................ [ 64%]
+.......................................                                  [100%]
+111 passed in 0.31s
+=== 2/3 变异自证 ===
+M1: exit=1 :: 5 failed, 2 passed in 0.12s
+M1: 已恢复，SHA 与变异前一致
+M2: exit=1 :: 3 failed, 24 passed in 0.18s
+M2: 已恢复，SHA 与变异前一致
+M3: exit=1 :: 1 failed in 0.13s
+M3: 已恢复，SHA 与变异前一致
+MUTATION CHECK: PASS (3/3 变异均被测试捕获，源码已恢复原样)
+=== 3/3 核对 MANIFEST ===
+.github/workflows/ci.yml: OK
+.gitignore: OK
+ACCEPTANCE-EVIDENCE.md: OK
+README.md: OK
+config/synonyms/status.yaml: OK
+requirements.txt: OK
+scripts/mutation_check.py: OK
+scripts/run_all.sh: OK
+scripts/verify_no_float.py: OK
+setup.sh: OK
+src/cleaning/__init__.py: OK
+src/cleaning/batch.py: OK
+src/cleaning/cleaning.py: OK
+tests/test_batch.py: OK
+tests/test_clean_amount.py: OK
+tests/test_clean_bool.py: OK
+tests/test_clean_date.py: OK
+tests/test_clean_enum.py: OK
+tests/test_clean_text.py: OK
+tests/test_no_float.py: OK
+SELFTEST: PASS
